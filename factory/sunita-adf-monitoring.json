@@ -1,0 +1,16 @@
+{
+	"name": "sunita-adf-monitoring",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6e22dc80-bf99-47ad-acbe-c2174130fe1e",
+		"tenantId": "0d2a7013-3965-4aec-a694-ee0ef2351cbc"
+	}
+}
