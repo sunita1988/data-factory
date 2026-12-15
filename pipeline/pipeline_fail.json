@@ -1,0 +1,19 @@
+{
+	"name": "pipeline_fail",
+	"properties": {
+		"description": "test",
+		"activities": [
+			{
+				"name": "Fail1",
+				"type": "Fail",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"message": "fail",
+					"errorCode": "403"
+				}
+			}
+		],
+		"annotations": []
+	}
+}
